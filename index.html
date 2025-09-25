@@ -8,6 +8,65 @@
     <script src="scripts/script.js" defer></script>
 </head>
 <body>
-    
+    <div class="the-whole-page">
+        <div class="image-and-logo">
+            <div class="logo">
+                <img src="images/logo.png" alt="">
+                <span>Streets</span>
+            </div>
+            <div class="credit">
+                <p>Photo by <a href="https://unsplash.com/@edelputte?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Eduard Delputte</a> on <a href="https://unsplash.com/photos/aerial-view-of-a-narrow-street-lined-with-tiled-roofs-3rc4xXfthRU?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
+            </div>
+        </div>
+
+        <div class="the-form-side">
+            <form action="">
+                <p>This is not a real service. We really think that you are interest to walk in our streets, and do some sightseeing. But such perfect service comes with a price as it should.</p>
+                <p>So, please share your bank account details.</p>
+
+                <fieldset>
+                    <legend>Let's Go!</legend>
+
+                    <p>
+                        <label for="first-name">FIRST NAME</label>
+                        <input type="text" id="first-name" name="first-name" required>
+                    </p>
+
+                    <p>
+                        <label for="last-name">LAST NAME</label>
+                        <input type="text" id="last-name" name="last-name" required>
+                    </p>
+
+                    <p>
+                        <label for="email">EMAIL</label>
+                        <input type="email" id="email" name="email" required>
+                    </p>
+
+                    <p>
+                        <label for="phone">PHONE NUMBER</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </p>
+
+                    <p>
+                        <label for="pwd">PASSWORD</label>
+                        <input type="password" id="pwd" name="pwd" required>
+                    </p>
+
+                    <p>
+                        <label for="cmfrm-pwd">CONFIRM PASSWORD</label>
+                        <input type="password" id="cmfrm-pwd" name="cmfrm-pwd" required>
+                    </p>
+                </fieldset>
+
+                <button type="submit">
+                    CREATE ACCOUNT
+                </button>
+
+                <p class="have-account">
+                    Already have an account? <a href="">Log in</a>
+                </p>
+            </form>
+        </div>
+    </div>
 </body>
 </html>
