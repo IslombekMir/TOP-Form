@@ -80,7 +80,7 @@
 /*Right side*/
 .the-form-side {
     flex: 0.7;
-    background-color: #ccc;
+    background-color: #fcfccc;
 }
 
 
@@ -91,6 +91,7 @@ form p:first-child {
 
 form > p {
     padding: 20px;
+    font-size: 1.2rem;
 }
 
 label {
@@ -100,6 +101,7 @@ label {
 fieldset {
     background-color: white;
     padding: 2rem;
+    padding-top: 2.5rem;
     display: flex;
     flex-wrap: wrap;
     gap : 40px;
@@ -107,10 +109,11 @@ fieldset {
 
     margin-top: 50px;
     border: none;
+    box-shadow: 0 5px 10px rgb(36, 33, 33, 0.7);
 }
 
 fieldset p {
-    width: 40%;
+    width: 150px;
     align-self: flex-end;
 }
 
@@ -128,9 +131,38 @@ button[type="submit"]:hover {
     opacity: 0.8;
 }
 
+button[type="submit"]:active {
+    position: relative;
+    top: 4px;
+}
+
+.have-account > a {
+    color: #255614;
+}
 
 legend {
     position: absolute;
     top: 10px;
     font-weight: 700;
+    font-size: 1.5rem;
+}
+
+/*Input feedback*/
+
+input {
+    border-radius: 5px;
+}
+
+input:user-invalid {
+    border: 2px solid red;
+}
+
+input:user-valid {
+    border: 2px solid greenyellow
+}
+
+input:focus-visible {
+    outline: none;
+    border: 2px solid blue;
+    box-shadow: 3px 2px 2px 2px rgb(172, 172, 172);
 }
